@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📚 Smart Study Planner</h1>
+
+    <!-- Input form -->
+    <form id="studyForm">
+      <input type="text" id="subject" placeholder="Enter Subject" required>
+      <input type="text" id="topic" placeholder="Enter Topic" required>
+      <input type="date" id="deadline" required>
+      <button type="submit">Add Task</button>
+    </form>
+
+    <!-- Task list -->
+    <h2>Your Plan</h2>
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
